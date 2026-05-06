@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Providers;
+
+
+use Illuminate\Support\Facades\URL; 
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     */
+    public function register(): void
+    {
+        // // Pastikan path ini mengarah dengan benar ke folder public_html Anda
+        // $this->app->usePublicPath(realpath(base_path('../public_html')));
+    }
+
+    /**
+     * Bootstrap any application services.
+     */
+    public function boot(): void
+    {
+        // if (app()->environment('production')) {
+        //     URL::forceScheme('https');
+        // }
+    }
+}
